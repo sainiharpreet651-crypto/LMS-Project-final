@@ -1,0 +1,5 @@
+tx_id,isbn,user_id,issue_date,due_date,return_date,fine,anomaly_flag,copies,copies_issued,status,returned
+1,GEN000004,karan,2025-11-07,2025-11-21,2025-11-07,0.0,0,1,0,issued,0
+2,GEN000012,user,2025-11-07,2025-11-21,2025-11-07,0.0,0,1,1,issued,0
+3,GEN000008,user,2025-11-07,2025-11-21,,0.0,0,1,1,issued,0
+4,GEN000023,user,2025-11-07,2025-11-21,,0.0,0,1,1,issued,0

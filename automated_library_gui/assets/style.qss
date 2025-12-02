@@ -1,0 +1,29 @@
+QWidget {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 11pt;
+    background: #f5f7fb;
+}
+QPushButton {
+    background: #3a8dde;
+    color: white;
+    border-radius: 4px;
+    padding: 6px 10px;
+}
+QPushButton:hover {
+    background: #2f7ec1;
+}
+QTableWidget {
+    background: white;
+    gridline-color: #e6e6e6;
+}
+QHeaderView::section {
+    background: #eef5fb;
+    padding: 4px;
+    border: 1px solid #e6e6e6;
+}
+QLineEdit, QTextEdit {
+    padding: 6px;
+    border: 1px solid #d0d7e2;
+    border-radius: 4px;
+    background: white;
+}
